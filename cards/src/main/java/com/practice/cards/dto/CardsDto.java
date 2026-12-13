@@ -9,6 +9,7 @@ import lombok.ToString;
 @ToString
 public class CardsDto {
 
+    private Integer cardId;
     private String mobileNumber;
     private String cardNumber;
     private String cardType;

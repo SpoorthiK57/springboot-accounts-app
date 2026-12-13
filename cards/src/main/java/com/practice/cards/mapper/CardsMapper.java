@@ -8,6 +8,7 @@ public class CardsMapper {
     public static CardsDto mapToCardsDto(Cards cards, CardsDto cardsDto) {
         cardsDto.setMobileNumber(cards.getMobileNumber());
         cardsDto.setCardNumber(cards.getCardNumber());
+        cardsDto.setCardId(cards.getCardId());
         cardsDto.setCardType(cards.getCardType());
         cardsDto.setTotalLimit(cards.getTotalLimit());
         cardsDto.setAmountUsed(cards.getAmountUsed());
